@@ -1,0 +1,8 @@
+{
+  "bandwidth_MHz": 93.091,
+  "symbol_duration_us": 12.375,
+  "range_resolution_m": 1.61,
+  "max_range_m": 1648.86,
+  "velocity_resolution_mps": 1.971,
+  "max_velocity_mps": 252.35
+}

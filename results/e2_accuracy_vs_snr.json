@@ -1,0 +1,318 @@
+{
+  "Wideband 24 GHz": {
+    "params": {
+      "bandwidth_MHz": 93.090816,
+      "symbol_duration_us": 12.375012375012377,
+      "range_resolution_m": 1.6102150076759452,
+      "max_range_m": 1648.8601678601678,
+      "velocity_resolution_mps": 1.9714867306367188,
+      "max_velocity_mps": 252.3503015215
+    },
+    "trials": 150,
+    "rows": [
+      {
+        "snr_db": -60.0,
+        "grid_range_rmse": 821.8589426902497,
+        "grid_velocity_rmse": 157.71484896358928,
+        "refined_range_rmse": 821.8502980722575,
+        "refined_velocity_rmse": 157.7044143429675,
+        "crb_range": 1.2260547748467718,
+        "crb_velocity": 1.501146118457887
+      },
+      {
+        "snr_db": -57.0,
+        "grid_range_rmse": 701.2431883575277,
+        "grid_velocity_rmse": 156.13745864564513,
+        "refined_range_rmse": 701.2344092853817,
+        "refined_velocity_rmse": 156.13453303886394,
+        "crb_range": 0.8679803092768158,
+        "crb_velocity": 1.062730066306873
+      },
+      {
+        "snr_db": -54.0,
+        "grid_range_rmse": 729.3629439556464,
+        "grid_velocity_rmse": 155.68986966798957,
+        "refined_range_rmse": 729.3627263364976,
+        "refined_velocity_rmse": 155.68622434575497,
+        "crb_range": 0.6144830008809621,
+        "crb_velocity": 0.7523552703802262
+      },
+      {
+        "snr_db": -51.0,
+        "grid_range_rmse": 813.5264985669204,
+        "grid_velocity_rmse": 158.70595778350076,
+        "refined_range_rmse": 813.522347524022,
+        "refined_velocity_rmse": 158.69917399594192,
+        "crb_range": 0.4350206500493912,
+        "crb_velocity": 0.5326267420248689
+      },
+      {
+        "snr_db": -48.0,
+        "grid_range_rmse": 748.6866177208374,
+        "grid_velocity_rmse": 165.55684779532854,
+        "refined_range_rmse": 748.6780921267328,
+        "refined_velocity_rmse": 165.55266214806383,
+        "crb_range": 0.3079710353225139,
+        "crb_velocity": 0.3770708566667638
+      },
+      {
+        "snr_db": -45.0,
+        "grid_range_rmse": 686.3646916816965,
+        "grid_velocity_rmse": 150.13396638140682,
+        "refined_range_rmse": 686.3643080580382,
+        "refined_velocity_rmse": 150.11914139061628,
+        "crb_range": 0.21802679616899218,
+        "crb_velocity": 0.26694572339135103
+      },
+      {
+        "snr_db": -42.0,
+        "grid_range_rmse": 464.1567369203396,
+        "grid_velocity_rmse": 88.74392493188958,
+        "refined_range_rmse": 464.16032836718784,
+        "refined_velocity_rmse": 88.75458833507129,
+        "crb_range": 0.1543511512306178,
+        "crb_velocity": 0.18898309953428116
+      },
+      {
+        "snr_db": -39.0,
+        "grid_range_rmse": 27.69811516895533,
+        "grid_velocity_rmse": 11.577868147945031,
+        "refined_range_rmse": 27.699627103025847,
+        "refined_velocity_rmse": 11.561912107158154,
+        "crb_range": 0.10927224682855435,
+        "crb_velocity": 0.13378978863514224
+      },
+      {
+        "snr_db": -36.0,
+        "grid_range_rmse": 0.12537503662217847,
+        "grid_velocity_rmse": 0.17840649767211703,
+        "refined_range_rmse": 0.0778151724310301,
+        "refined_velocity_rmse": 0.10119364450846632,
+        "crb_range": 0.07735882649245805,
+        "crb_velocity": 0.0947159168578938
+      },
+      {
+        "snr_db": -33.0,
+        "grid_range_rmse": 0.13378597077810797,
+        "grid_velocity_rmse": 0.15626897608989349,
+        "refined_range_rmse": 0.059482919325715436,
+        "refined_velocity_rmse": 0.06718693831317822,
+        "crb_range": 0.054765855100239624,
+        "crb_velocity": 0.06705373405362439
+      },
+      {
+        "snr_db": -30.0,
+        "grid_range_rmse": 0.12414821521498252,
+        "grid_velocity_rmse": 0.15075980104448025,
+        "refined_range_rmse": 0.03889135680693997,
+        "refined_velocity_rmse": 0.050455648666736394,
+        "crb_range": 0.03877125624640719,
+        "crb_velocity": 0.04747040835047851
+      },
+      {
+        "snr_db": -27.0,
+        "grid_range_rmse": 0.12087389052932199,
+        "grid_velocity_rmse": 0.14351909594591564,
+        "refined_range_rmse": 0.027755924185696723,
+        "refined_velocity_rmse": 0.03639626096713824,
+        "crb_range": 0.02744794741492115,
+        "crb_velocity": 0.03360647547471485
+      },
+      {
+        "snr_db": -24.0,
+        "grid_range_rmse": 0.10843798087609863,
+        "grid_velocity_rmse": 0.13880214120614437,
+        "refined_range_rmse": 0.020584058141483542,
+        "refined_velocity_rmse": 0.023250084779428266,
+        "crb_range": 0.019431658662390917,
+        "crb_velocity": 0.02379156264033329
+      },
+      {
+        "snr_db": -21.0,
+        "grid_range_rmse": 0.11816753971874418,
+        "grid_velocity_rmse": 0.14210124408916133,
+        "refined_range_rmse": 0.012236399714098825,
+        "refined_velocity_rmse": 0.017575518981334647,
+        "crb_range": 0.013756560833631169,
+        "crb_velocity": 0.016843136475135103
+      },
+      {
+        "snr_db": -18.0,
+        "grid_range_rmse": 0.11448245181787688,
+        "grid_velocity_rmse": 0.14149495589634623,
+        "refined_range_rmse": 0.009510500051838401,
+        "refined_velocity_rmse": 0.011602583157738369,
+        "crb_range": 0.009738899249793128,
+        "crb_velocity": 0.011924027463378605
+      },
+      {
+        "snr_db": -15.0,
+        "grid_range_rmse": 0.11722898956409929,
+        "grid_velocity_rmse": 0.14061460401782475,
+        "refined_range_rmse": 0.007001500084713741,
+        "refined_velocity_rmse": 0.009061562719524914,
+        "crb_range": 0.006894612668432888,
+        "crb_velocity": 0.008441564975579569
+      }
+    ],
+    "runtime_s": 429.3
+  },
+  "Narrowband 5.9 GHz (802.11p-like)": {
+    "params": {
+      "bandwidth_MHz": 4.0625,
+      "symbol_duration_us": 16.0,
+      "range_resolution_m": 36.89753329230769,
+      "max_range_m": 1918.6717312,
+      "velocity_resolution_mps": 6.2026710225768005,
+      "max_velocity_mps": 793.9418908898305
+    },
+    "trials": 150,
+    "rows": [
+      {
+        "snr_db": -45.0,
+        "grid_range_rmse": 914.9386810349333,
+        "grid_velocity_rmse": 544.0575004833311,
+        "refined_range_rmse": 915.0719060815497,
+        "refined_velocity_rmse": 544.034598418618,
+        "crb_range": 22.174393821917455,
+        "crb_velocity": 3.7269722870197817
+      },
+      {
+        "snr_db": -42.0,
+        "grid_range_rmse": 871.9159041535825,
+        "grid_velocity_rmse": 551.9643786299918,
+        "refined_range_rmse": 872.0044544538722,
+        "refined_velocity_rmse": 551.9496340416295,
+        "crb_range": 15.69826862750014,
+        "crb_velocity": 2.6384943191121644
+      },
+      {
+        "snr_db": -39.0,
+        "grid_range_rmse": 850.1368374059431,
+        "grid_velocity_rmse": 509.4219671259122,
+        "refined_range_rmse": 850.0352786082872,
+        "refined_velocity_rmse": 509.3830858829869,
+        "crb_range": 11.113523096968486,
+        "crb_velocity": 1.8679109303369525
+      },
+      {
+        "snr_db": -36.0,
+        "grid_range_rmse": 877.6492786016843,
+        "grid_velocity_rmse": 473.356372715573,
+        "refined_range_rmse": 877.8509833194269,
+        "refined_velocity_rmse": 473.36855943173765,
+        "crb_range": 7.86777182615459,
+        "crb_velocity": 1.3223796687370988
+      },
+      {
+        "snr_db": -33.0,
+        "grid_range_rmse": 820.5363910708655,
+        "grid_velocity_rmse": 426.7084552264125,
+        "refined_range_rmse": 820.4362481574667,
+        "refined_velocity_rmse": 426.68611794557535,
+        "crb_range": 5.569955896822431,
+        "crb_velocity": 0.9361731118377217
+      },
+      {
+        "snr_db": -30.0,
+        "grid_range_rmse": 466.88073620062556,
+        "grid_velocity_rmse": 306.7250510457888,
+        "refined_range_rmse": 466.5119742300445,
+        "refined_velocity_rmse": 306.71029764791393,
+        "crb_range": 3.943226796361011,
+        "crb_velocity": 0.6627598079792951
+      },
+      {
+        "snr_db": -27.0,
+        "grid_range_rmse": 121.685642529332,
+        "grid_velocity_rmse": 69.53479840812184,
+        "refined_range_rmse": 121.34715568398467,
+        "refined_velocity_rmse": 69.5495520987621,
+        "crb_range": 2.7915907873543477,
+        "crb_velocity": 0.4691980121181829
+      },
+      {
+        "snr_db": -24.0,
+        "grid_range_rmse": 3.3098341757700296,
+        "grid_velocity_rmse": 0.5548555571109904,
+        "refined_range_rmse": 1.797877794725962,
+        "refined_velocity_rmse": 0.2958344770095874,
+        "crb_range": 1.9762949296331063,
+        "crb_velocity": 0.3321667547204851
+      },
+      {
+        "snr_db": -21.0,
+        "grid_range_rmse": 3.3064515653374293,
+        "grid_velocity_rmse": 0.530651522358311,
+        "refined_range_rmse": 1.48141076463577,
+        "refined_velocity_rmse": 0.24356232888634696,
+        "crb_range": 1.3991096641335041,
+        "crb_velocity": 0.23515605371692744
+      },
+      {
+        "snr_db": -18.0,
+        "grid_range_rmse": 3.1584330384331443,
+        "grid_velocity_rmse": 0.47555024883895114,
+        "refined_range_rmse": 1.0321469159003827,
+        "refined_velocity_rmse": 0.18382485406602933,
+        "crb_range": 0.9904937886144214,
+        "crb_velocity": 0.16647773690130863
+      },
+      {
+        "snr_db": -15.0,
+        "grid_range_rmse": 2.6829387309902657,
+        "grid_velocity_rmse": 0.46522892644439423,
+        "refined_range_rmse": 0.6946920939714203,
+        "refined_velocity_rmse": 0.10522041787665021,
+        "crb_range": 0.7012159021082531,
+        "crb_velocity": 0.1178572120330931
+      },
+      {
+        "snr_db": -12.0,
+        "grid_range_rmse": 2.594438109158834,
+        "grid_velocity_rmse": 0.46400417813712674,
+        "refined_range_rmse": 0.5249033289403068,
+        "refined_velocity_rmse": 0.07528147324016182,
+        "crb_range": 0.496422841840658,
+        "crb_velocity": 0.08343651641809573
+      },
+      {
+        "snr_db": -9.0,
+        "grid_range_rmse": 2.8626944143244115,
+        "grid_velocity_rmse": 0.4578940832466244,
+        "refined_range_rmse": 0.38756482249662905,
+        "refined_velocity_rmse": 0.06011653098836563,
+        "crb_range": 0.35144045815308744,
+        "crb_velocity": 0.059068530061888794
+      },
+      {
+        "snr_db": -6.0,
+        "grid_range_rmse": 2.7079457599206154,
+        "grid_velocity_rmse": 0.44554446107997203,
+        "refined_range_rmse": 0.23240826118832125,
+        "refined_velocity_rmse": 0.03965684332829483,
+        "crb_range": 0.24880079081150835,
+        "crb_velocity": 0.041817316847081884
+      },
+      {
+        "snr_db": -3.0,
+        "grid_range_rmse": 2.5194009265822177,
+        "grid_velocity_rmse": 0.43575633992959006,
+        "refined_range_rmse": 0.1744368352815818,
+        "refined_velocity_rmse": 0.030613852043278746,
+        "crb_range": 0.17613747100644708,
+        "crb_velocity": 0.029604393176147416
+      },
+      {
+        "snr_db": 0.0,
+        "grid_range_rmse": 2.6160845344344406,
+        "grid_velocity_rmse": 0.460801953248205,
+        "refined_range_rmse": 0.13313902682872114,
+        "refined_velocity_rmse": 0.019440375295428153,
+        "crb_range": 0.12469578007109752,
+        "crb_velocity": 0.0209583053483041
+      }
+    ],
+    "runtime_s": 14.2
+  }
+}
